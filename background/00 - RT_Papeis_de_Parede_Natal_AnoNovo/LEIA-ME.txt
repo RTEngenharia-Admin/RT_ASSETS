@@ -1,0 +1,23 @@
+PAPÉIS DE PAREDE - RT ENGENHARIA E AUTOMAÇÃO
+=============================================
+
+COMO ESCOLHER O ARQUIVO CERTO
+1. No computador, veja a resolução da tela:
+   Windows: botão direito na área de trabalho > Configurações de exibição > "Resolução da tela"
+   Mac: menu Apple > Ajustes do Sistema > Telas
+2. Abra a pasta com a mesma resolução (ex.: "1920x1080 (16x9 Full HD)").
+3. Se a resolução exata não existir, use a pasta de MESMO formato com resolução MAIOR
+   (ex.: tela 1536x864 -> use 1920x1080). Nunca use uma menor: a imagem perde nitidez.
+
+FORMATOS
+- 16x9: a maioria dos monitores e notebooks
+- 16x10: MacBooks e alguns notebooks e monitores (1920x1200, 2560x1600)
+- 21x9 / 32x9: monitores ultrawide
+- 4x3, 5x4, 3x2: monitores antigos e Microsoft Surface
+
+VERSÕES
+- "Natal Gorro": usar até o Natal | "AnoNovo Relogio": usar até o início de janeiro
+- Todos os arquivos estão em JPG na qualidade máxima
+
+Em todas as resoluções o logo fica centralizado e na mesma proporção.
+No Windows, use o ajuste "Preencher" (Personalizar > Tela de fundo).
